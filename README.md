@@ -21,4 +21,4 @@ Estudiante formándome en **Big Data e Inteligencia Artificial**. Me interesa co
 
 ### 📫 Contacto
 
-Escríbeme por LinkedIn o abre un issue en cualquiera de mis repositorios.
+[LinkedIn](https://www.linkedin.com/in/rub%C3%A9n-basilio-de-mat%C3%ADas-1513a73aa) · o abre un issue en cualquiera de mis repositorios.
